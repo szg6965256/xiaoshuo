@@ -1,0 +1,8 @@
+# 忽略 CodeBuddy 本地缓存和临时文件
+.codebuddy/cache/
+.codebuddy/.cache/
+.codebuddy/*.tmp
+
+# 保留配置目录以便同步
+!.codebuddy/
+!.codebuddy/config/
